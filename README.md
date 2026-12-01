@@ -1,3 +1,9 @@
 # AoC
 
-Solutions of Advent of code in C++
+Solutions of [Advent of Code](https://adventofcode.com/) in C++.
+
+## Progress
+
+| Day | Title      | Part 1 | Part 2 |
+|-----|------------|:------:|:------:|
+| 1   | Dusty Shed |   ✅   |   ✅   |
