@@ -8,3 +8,4 @@ Solutions of [Advent of Code](https://adventofcode.com/) in C++.
 |-----|----------------------|:------:|:------:|
 | 1   | Dusty Shed           |   ✅   |   ✅   |
 | 2   | Fulminating Farmland |   ✅   |   ✅   |
+| 3   | Foggy Forest         |   ✅   |   ✅   |
